@@ -6,7 +6,6 @@ export function swaggerImplementation(app: INestApplication<any>) {
     .setTitle('Queue')
     .setDescription(' API description')
     .setVersion('1.0')
-    .addTag('docs')
     .build();
   const documentFactory = () => SwaggerModule.createDocument(app, config);
   SwaggerModule.setup('docs', app, documentFactory);
