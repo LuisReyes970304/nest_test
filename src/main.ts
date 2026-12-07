@@ -12,7 +12,7 @@ async function bootstrap() {
   // This is to use the environment variables from the main.app
   const configService = app.get(ConfigService);
 
-  const port = configService.get('PORT');
+  const port = configService.get('port');
 
   await app.listen(port);
 
